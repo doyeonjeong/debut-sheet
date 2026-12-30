@@ -1,0 +1,5 @@
+tools/fonts-original/
+.venv/
+.omc/
+__pycache__/
+.DS_Store

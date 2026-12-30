@@ -1,0 +1,8 @@
+The character pictures (the files in this folder, site/icon-*.png and the
+pictures in docs/) are not covered by the MIT license. They are here to show
+this demo. You can keep them while you try the page out, but please use your own
+art before you take commissions.
+
+이 폴더의 캐릭터 그림과 site/icon-*.png, docs/의 그림은 MIT 라이선스에
+들어가지 않아요. 이 데모를 보여 주려고 넣은 그림이에요.
+써 보는 동안에는 그대로 두어도 되지만, 의뢰를 받기 전에는 내 그림으로 바꿔 주세요.
